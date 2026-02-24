@@ -1,0 +1,11 @@
+{
+  "_INSTRUCOES_": "Substitua este arquivo pelo google-services.json do seu projeto Firebase",
+  "_STEPS_": [
+    "1. Acesse https://console.firebase.google.com/",
+    "2. Crie ou selecione o projeto FieldMate",
+    "3. Adicione um app Android com package: com.fieldmate.app",
+    "4. Baixe o google-services.json",
+    "5. Coloque o arquivo na pasta app/ (mesmo local deste arquivo)",
+    "6. Delete este arquivo .placeholder"
+  ]
+}

@@ -1,0 +1,43 @@
+package com.fieldmate.app.data.repository;
+
+import com.google.firebase.firestore.FirebaseFirestore;
+import dagger.internal.DaggerGenerated;
+import dagger.internal.Factory;
+import dagger.internal.QualifierMetadata;
+import dagger.internal.ScopeMetadata;
+import javax.annotation.processing.Generated;
+import javax.inject.Provider;
+
+@ScopeMetadata
+@QualifierMetadata
+@DaggerGenerated
+@Generated(
+    value = "dagger.internal.codegen.ComponentProcessor",
+    comments = "https://dagger.dev"
+)
+@SuppressWarnings({
+    "unchecked",
+    "rawtypes",
+    "KotlinInternal",
+    "KotlinInternalInJava"
+})
+public final class PlayerRepositoryImpl_Factory implements Factory<PlayerRepositoryImpl> {
+  private final Provider<FirebaseFirestore> firestoreProvider;
+
+  public PlayerRepositoryImpl_Factory(Provider<FirebaseFirestore> firestoreProvider) {
+    this.firestoreProvider = firestoreProvider;
+  }
+
+  @Override
+  public PlayerRepositoryImpl get() {
+    return newInstance(firestoreProvider.get());
+  }
+
+  public static PlayerRepositoryImpl_Factory create(Provider<FirebaseFirestore> firestoreProvider) {
+    return new PlayerRepositoryImpl_Factory(firestoreProvider);
+  }
+
+  public static PlayerRepositoryImpl newInstance(FirebaseFirestore firestore) {
+    return new PlayerRepositoryImpl(firestore);
+  }
+}

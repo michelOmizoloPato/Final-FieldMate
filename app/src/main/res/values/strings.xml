@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FieldMate</string>
+    <string name="default_web_client_id">seu_web_client_id_aqui</string>
+</resources>

@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "430816326902",
+    "project_id": "fieldmate-6c537",
+    "storage_bucket": "fieldmate-6c537.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430816326902:android:f8d39455b8e1f0808128d7",
+        "android_client_info": {
+          "package_name": "com.fieldmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "430816326902-ba3g9idjg19e4jul1s4o9lm19t36aelr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZZJRO6cYjNhpRJw6cyTdZP0O5VVKDO_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "430816326902-ba3g9idjg19e4jul1s4o9lm19t36aelr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430816326902:android:95fcb16a2491ae808128d7",
+        "android_client_info": {
+          "package_name": "com.fieldmate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "430816326902-ba3g9idjg19e4jul1s4o9lm19t36aelr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZZJRO6cYjNhpRJw6cyTdZP0O5VVKDO_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "430816326902-ba3g9idjg19e4jul1s4o9lm19t36aelr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Regras para usuários
+    match /users/{userId} {
+      // Usuário pode ler e escrever apenas seus próprios dados
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Regras para times
+    match /teams/{teamId} {
+      // Qualquer usuário autenticado pode ler times
+      allow read: if request.auth != null;
+      
+      // Apenas admins podem criar/atualizar times
+      allow create: if request.auth != null;
+      allow update, delete: if request.auth != null && 
+        (request.auth.uid in resource.data.adminIds);
+    }
+    
+    // Regras para jogos
+    match /games/{gameId} {
+      // Usuários autenticados podem ler jogos
+      allow read: if request.auth != null;
+      
+      // Apenas admins do time podem criar/modificar jogos
+      allow create, update, delete: if request.auth != null &&
+        exists(/databases/$(database)/documents/teams/$(resource.data.teamId)) &&
+        request.auth.uid in get(/databases/$(database)/documents/teams/$(resource.data.teamId)).data.adminIds;
+    }
+  }
+}
